@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker",
-  "updated_at": "2026-12-10T17:30:25Z",
+  "updated_at": "2026-12-11T18:52:03Z",
   "pages_scanned": 29,
   "groups": [
     {
@@ -16,7 +16,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:22:13Z"
+      "profile_checked_at": "2026-12-11T18:44:24Z"
     },
     {
       "group_id": "ucylocker",
@@ -30,7 +30,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:22:15Z"
+      "profile_checked_at": "2026-12-11T18:44:26Z"
     },
     {
       "group_id": "0apt",
@@ -49,7 +49,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:17Z"
+      "profile_checked_at": "2026-12-11T18:44:27Z"
     },
     {
       "group_id": "0day",
@@ -68,7 +68,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:17Z"
+      "profile_checked_at": "2026-12-11T18:44:28Z"
     },
     {
       "group_id": "0mega",
@@ -82,7 +82,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:22:20Z"
+      "profile_checked_at": "2026-12-11T18:44:29Z"
     },
     {
       "group_id": "0mid16b",
@@ -121,7 +121,26 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:23Z"
+      "profile_checked_at": "2026-12-11T18:44:31Z"
+    },
+    {
+      "group_id": "0x00",
+      "name": "0x00",
+      "status": "unknown",
+      "types": "Data Broker",
+      "first_seen": "October 2026",
+      "last_seen": "October 2026",
+      "profile_url": "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/0x00",
+      "leak_sites": [
+        {
+          "kind": "onion",
+          "url": "http://oxooxmnl67z5t5cctt3uw7ukqoy6k7kr6x5vn2yyhcfpbuj5ddq2hjid.onion/"
+        }
+      ],
+      "profile_status": "ok",
+      "leak_sites_scope": "extortion_links",
+      "leak_sites_status": "ok",
+      "profile_checked_at": "2026-12-11T18:44:33Z"
     },
     {
       "group_id": "2023lock",
@@ -160,7 +179,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:24Z"
+      "profile_checked_at": "2026-12-11T18:44:34Z"
     },
     {
       "group_id": "2027-data-leaks",
@@ -174,7 +193,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:25Z"
+      "profile_checked_at": "2026-12-11T18:44:35Z"
     },
     {
       "group_id": "8base",
@@ -201,7 +220,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:27Z"
+      "profile_checked_at": "2026-12-11T18:44:36Z"
     },
     {
       "group_id": "abrahams-ax",
@@ -228,7 +247,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:29Z"
+      "profile_checked_at": "2026-12-11T18:44:37Z"
     },
     {
       "group_id": "abyss",
@@ -247,7 +266,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:29Z"
+      "profile_checked_at": "2026-12-11T18:44:38Z"
     },
     {
       "group_id": "aids-trojan",
@@ -261,7 +280,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:31Z"
+      "profile_checked_at": "2026-12-11T18:44:39Z"
     },
     {
       "group_id": "ailock",
@@ -280,7 +299,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:32Z"
+      "profile_checked_at": "2026-12-11T18:44:40Z"
     },
     {
       "group_id": "akira",
@@ -299,7 +318,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:33Z"
+      "profile_checked_at": "2026-12-11T18:44:41Z"
     },
     {
       "group_id": "albabat",
@@ -313,7 +332,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:22:34Z"
+      "profile_checked_at": "2026-12-11T18:44:43Z"
     },
     {
       "group_id": "albabat-beta",
@@ -327,7 +346,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:22:36Z"
+      "profile_checked_at": "2026-12-11T18:44:44Z"
     },
     {
       "group_id": "alduin",
@@ -346,7 +365,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:36Z"
+      "profile_checked_at": "2026-12-11T18:44:45Z"
     },
     {
       "group_id": "alp-001",
@@ -369,7 +388,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:38Z"
+      "profile_checked_at": "2026-12-11T18:44:46Z"
     },
     {
       "group_id": "alpha-locker",
@@ -388,7 +407,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:39Z"
+      "profile_checked_at": "2026-12-11T18:44:47Z"
     },
     {
       "group_id": "alphv",
@@ -419,7 +438,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:40Z"
+      "profile_checked_at": "2026-12-11T18:44:49Z"
     },
     {
       "group_id": "anonymous",
@@ -433,7 +452,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:22:41Z"
+      "profile_checked_at": "2026-12-11T18:44:50Z"
     },
     {
       "group_id": "anubis",
@@ -456,7 +475,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:42Z"
+      "profile_checked_at": "2026-12-11T18:44:51Z"
     },
     {
       "group_id": "aoqin-leaks",
@@ -475,7 +494,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:43Z"
+      "profile_checked_at": "2026-12-11T18:44:51Z"
     },
     {
       "group_id": "apos-security",
@@ -494,7 +513,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:44Z"
+      "profile_checked_at": "2026-12-11T18:44:53Z"
     },
     {
       "group_id": "arachna-leak",
@@ -513,7 +532,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:45Z"
+      "profile_checked_at": "2026-12-11T18:44:54Z"
     },
     {
       "group_id": "archive-iah6477",
@@ -532,7 +551,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:46Z"
+      "profile_checked_at": "2026-12-11T18:44:55Z"
     },
     {
       "group_id": "arcus-media",
@@ -551,7 +570,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:49Z"
+      "profile_checked_at": "2026-12-11T18:44:57Z"
     },
     {
       "group_id": "argonauts-group",
@@ -570,7 +589,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:50Z"
+      "profile_checked_at": "2026-12-11T18:44:58Z"
     },
     {
       "group_id": "arkana-security",
@@ -593,7 +612,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:52Z"
+      "profile_checked_at": "2026-12-11T18:45:00Z"
     },
     {
       "group_id": "arvin-club",
@@ -607,7 +626,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:54Z"
+      "profile_checked_at": "2026-12-11T18:45:01Z"
     },
     {
       "group_id": "atomsilo",
@@ -630,7 +649,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:54Z"
+      "profile_checked_at": "2026-12-11T18:45:02Z"
     },
     {
       "group_id": "aur0ra",
@@ -657,7 +676,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:55Z"
+      "profile_checked_at": "2026-12-11T18:45:02Z"
     },
     {
       "group_id": "avoslocker",
@@ -680,7 +699,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:22:57Z"
+      "profile_checked_at": "2026-12-11T18:45:04Z"
     },
     {
       "group_id": "azov",
@@ -694,7 +713,26 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:22:58Z"
+      "profile_checked_at": "2026-12-11T18:45:05Z"
+    },
+    {
+      "group_id": "azur-group",
+      "name": "Azur Group",
+      "status": "active",
+      "types": "Data Broker",
+      "first_seen": "December 2026",
+      "last_seen": null,
+      "profile_url": "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/azur-group",
+      "leak_sites": [
+        {
+          "kind": "onion",
+          "url": "http://azurir2zeebfxsc7qh6scodaywvjlwkxft4tsfefybhxwoglhp5poiqd.onion/"
+        }
+      ],
+      "profile_status": "ok",
+      "leak_sites_scope": "extortion_links",
+      "leak_sites_status": "ok",
+      "profile_checked_at": "2026-12-11T18:45:06Z"
     },
     {
       "group_id": "azzasec",
@@ -708,7 +746,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:23:00Z"
+      "profile_checked_at": "2026-12-11T18:45:06Z"
     },
     {
       "group_id": "babuk",
@@ -731,7 +769,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:01Z"
+      "profile_checked_at": "2026-12-11T18:45:08Z"
     },
     {
       "group_id": "bagli",
@@ -745,7 +783,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:23:02Z"
+      "profile_checked_at": "2026-12-11T18:45:09Z"
     },
     {
       "group_id": "barracuda",
@@ -768,7 +806,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:03Z"
+      "profile_checked_at": "2026-12-11T18:45:10Z"
     },
     {
       "group_id": "bashe",
@@ -815,7 +853,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:03Z"
+      "profile_checked_at": "2026-12-11T18:45:11Z"
     },
     {
       "group_id": "beast",
@@ -838,7 +876,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:04Z"
+      "profile_checked_at": "2026-12-11T18:45:12Z"
     },
     {
       "group_id": "belsen-group",
@@ -857,7 +895,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:06Z"
+      "profile_checked_at": "2026-12-11T18:45:13Z"
     },
     {
       "group_id": "benzona",
@@ -880,7 +918,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:06Z"
+      "profile_checked_at": "2026-12-11T18:45:13Z"
     },
     {
       "group_id": "bert",
@@ -899,7 +937,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:08Z"
+      "profile_checked_at": "2026-12-11T18:45:15Z"
     },
     {
       "group_id": "bianlian",
@@ -926,7 +964,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:09Z"
+      "profile_checked_at": "2026-12-11T18:45:16Z"
     },
     {
       "group_id": "bigbobross",
@@ -940,7 +978,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:23:10Z"
+      "profile_checked_at": "2026-12-11T18:45:18Z"
     },
     {
       "group_id": "bjorkanism",
@@ -963,7 +1001,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:12Z"
+      "profile_checked_at": "2026-12-11T18:45:19Z"
     },
     {
       "group_id": "bl00dy",
@@ -977,7 +1015,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:14Z"
+      "profile_checked_at": "2026-12-11T18:45:21Z"
     },
     {
       "group_id": "blckt0r",
@@ -996,7 +1034,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:15Z"
+      "profile_checked_at": "2026-12-11T18:45:22Z"
     },
     {
       "group_id": "black-basta",
@@ -1015,7 +1053,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:20Z"
+      "profile_checked_at": "2026-12-11T18:45:25Z"
     },
     {
       "group_id": "black-basta-v2",
@@ -1034,7 +1072,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:21Z"
+      "profile_checked_at": "2026-12-11T18:45:26Z"
     },
     {
       "group_id": "black-shrantac",
@@ -1057,7 +1095,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:23Z"
+      "profile_checked_at": "2026-12-11T18:45:27Z"
     },
     {
       "group_id": "black-x",
@@ -1076,7 +1114,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:24Z"
+      "profile_checked_at": "2026-12-11T18:45:28Z"
     },
     {
       "group_id": "black-eris",
@@ -1095,7 +1133,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:24Z"
+      "profile_checked_at": "2026-12-11T18:45:29Z"
     },
     {
       "group_id": "blackbyte",
@@ -1114,7 +1152,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:25Z"
+      "profile_checked_at": "2026-12-11T18:45:29Z"
     },
     {
       "group_id": "blackbyte-crux",
@@ -1133,7 +1171,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:27Z"
+      "profile_checked_at": "2026-12-11T18:45:31Z"
     },
     {
       "group_id": "blackdolphin",
@@ -1156,7 +1194,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:28Z"
+      "profile_checked_at": "2026-12-11T18:45:32Z"
     },
     {
       "group_id": "blackfield",
@@ -1179,7 +1217,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:29Z"
+      "profile_checked_at": "2026-12-11T18:45:33Z"
     },
     {
       "group_id": "blacklock",
@@ -1198,7 +1236,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:30Z"
+      "profile_checked_at": "2026-12-11T18:45:34Z"
     },
     {
       "group_id": "blacklocks",
@@ -1217,7 +1255,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:31Z"
+      "profile_checked_at": "2026-12-11T18:45:35Z"
     },
     {
       "group_id": "blackmatter",
@@ -1231,7 +1269,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:23:33Z"
+      "profile_checked_at": "2026-12-11T18:45:36Z"
     },
     {
       "group_id": "blacknevas",
@@ -1250,7 +1288,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:34Z"
+      "profile_checked_at": "2026-12-11T18:45:37Z"
     },
     {
       "group_id": "blackout",
@@ -1269,7 +1307,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:35Z"
+      "profile_checked_at": "2026-12-11T18:45:38Z"
     },
     {
       "group_id": "blackskull",
@@ -1283,7 +1321,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:23:36Z"
+      "profile_checked_at": "2026-12-11T18:45:39Z"
     },
     {
       "group_id": "blacksuit",
@@ -1306,7 +1344,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:37Z"
+      "profile_checked_at": "2026-12-11T18:45:40Z"
     },
     {
       "group_id": "blackwater",
@@ -1325,7 +1363,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:38Z"
+      "profile_checked_at": "2026-12-11T18:45:41Z"
     },
     {
       "group_id": "bluebox-10",
@@ -1344,7 +1382,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:40Z"
+      "profile_checked_at": "2026-12-11T18:45:42Z"
     },
     {
       "group_id": "bluesky",
@@ -1358,7 +1396,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:23:41Z"
+      "profile_checked_at": "2026-12-11T18:45:43Z"
     },
     {
       "group_id": "bluewhale",
@@ -1377,7 +1415,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:42Z"
+      "profile_checked_at": "2026-12-11T18:45:43Z"
     },
     {
       "group_id": "booba-project",
@@ -1396,7 +1434,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:43Z"
+      "profile_checked_at": "2026-12-11T18:45:44Z"
     },
     {
       "group_id": "bqtlock",
@@ -1415,7 +1453,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:43Z"
+      "profile_checked_at": "2026-12-11T18:45:45Z"
     },
     {
       "group_id": "brain-cipher",
@@ -1434,7 +1472,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:44Z"
+      "profile_checked_at": "2026-12-11T18:45:46Z"
     },
     {
       "group_id": "bravox",
@@ -1453,7 +1491,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:45Z"
+      "profile_checked_at": "2026-12-11T18:45:46Z"
     },
     {
       "group_id": "brotherhood",
@@ -1472,7 +1510,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:46Z"
+      "profile_checked_at": "2026-12-11T18:45:48Z"
     },
     {
       "group_id": "byod",
@@ -1491,7 +1529,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:47Z"
+      "profile_checked_at": "2026-12-11T18:45:48Z"
     },
     {
       "group_id": "cactus",
@@ -1510,7 +1548,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:48Z"
+      "profile_checked_at": "2026-12-11T18:45:50Z"
     },
     {
       "group_id": "cephalus",
@@ -1529,7 +1567,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:49Z"
+      "profile_checked_at": "2026-12-11T18:45:50Z"
     },
     {
       "group_id": "chaos",
@@ -1548,7 +1586,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:23:50Z"
+      "profile_checked_at": "2026-12-11T18:45:51Z"
     },
     {
       "group_id": "chaos-v10",
@@ -1562,7 +1600,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:23:52Z"
+      "profile_checked_at": "2026-12-11T18:45:53Z"
     },
     {
       "group_id": "chaos-v20",
@@ -1576,7 +1614,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:23:53Z"
+      "profile_checked_at": "2026-12-11T18:45:54Z"
     },
     {
       "group_id": "chaos-v30",
@@ -1590,7 +1628,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:23:55Z"
+      "profile_checked_at": "2026-12-11T18:45:56Z"
     },
     {
       "group_id": "chaos-v40",
@@ -1604,7 +1642,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:23:56Z"
+      "profile_checked_at": "2026-12-11T18:45:57Z"
     },
     {
       "group_id": "chaos-v50",
@@ -1618,7 +1656,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:23:57Z"
+      "profile_checked_at": "2026-12-11T18:45:58Z"
     },
     {
       "group_id": "chastitylock",
@@ -1632,7 +1670,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:23:59Z"
+      "profile_checked_at": "2026-12-11T18:45:59Z"
     },
     {
       "group_id": "cheerscrypt",
@@ -1651,7 +1689,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:00Z"
+      "profile_checked_at": "2026-12-11T18:46:00Z"
     },
     {
       "group_id": "cheng-xilun",
@@ -1665,7 +1703,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:24:02Z"
+      "profile_checked_at": "2026-12-11T18:46:01Z"
     },
     {
       "group_id": "chort",
@@ -1684,7 +1722,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:03Z"
+      "profile_checked_at": "2026-12-11T18:46:03Z"
     },
     {
       "group_id": "cicada3301",
@@ -1739,7 +1777,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:05Z"
+      "profile_checked_at": "2026-12-11T18:46:03Z"
     },
     {
       "group_id": "ciphbit",
@@ -1762,7 +1800,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:05Z"
+      "profile_checked_at": "2026-12-11T18:46:04Z"
     },
     {
       "group_id": "cipherforce",
@@ -1781,7 +1819,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:07Z"
+      "profile_checked_at": "2026-12-11T18:46:05Z"
     },
     {
       "group_id": "cl0p",
@@ -1804,21 +1842,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:07Z"
-    },
-    {
-      "group_id": "climax-inc",
-      "name": "Climax Inc.",
-      "status": "active",
-      "types": "Data Broker",
-      "first_seen": "October 2026",
-      "last_seen": null,
-      "profile_url": "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/climax-inc",
-      "leak_sites": [],
-      "profile_status": "ok",
-      "leak_sites_scope": "extortion_links",
-      "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:24:08Z"
+      "profile_checked_at": "2026-12-11T18:46:06Z"
     },
     {
       "group_id": "cloak",
@@ -1837,7 +1861,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:09Z"
+      "profile_checked_at": "2026-12-11T18:46:07Z"
     },
     {
       "group_id": "cmd-organization",
@@ -1860,7 +1884,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:10Z"
+      "profile_checked_at": "2026-12-11T18:46:08Z"
     },
     {
       "group_id": "coinbase-cartel",
@@ -1879,7 +1903,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:10Z"
+      "profile_checked_at": "2026-12-11T18:46:08Z"
     },
     {
       "group_id": "crazyhunter",
@@ -1898,7 +1922,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:12Z"
+      "profile_checked_at": "2026-12-11T18:46:10Z"
     },
     {
       "group_id": "crimson-walrus",
@@ -1917,7 +1941,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:13Z"
+      "profile_checked_at": "2026-12-11T18:46:11Z"
     },
     {
       "group_id": "crosslock",
@@ -1936,7 +1960,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:14Z"
+      "profile_checked_at": "2026-12-11T18:46:12Z"
     },
     {
       "group_id": "crpxo",
@@ -1955,7 +1979,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:16Z"
+      "profile_checked_at": "2026-12-11T18:46:14Z"
     },
     {
       "group_id": "crpxo-v20",
@@ -1978,7 +2002,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:17Z"
+      "profile_checked_at": "2026-12-11T18:46:15Z"
     },
     {
       "group_id": "cry0",
@@ -2001,7 +2025,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:17Z"
+      "profile_checked_at": "2026-12-11T18:46:15Z"
     },
     {
       "group_id": "cryptnet",
@@ -2036,7 +2060,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:19Z"
+      "profile_checked_at": "2026-12-11T18:46:17Z"
     },
     {
       "group_id": "crypto24",
@@ -2055,7 +2079,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:19Z"
+      "profile_checked_at": "2026-12-11T18:46:17Z"
     },
     {
       "group_id": "crywiper",
@@ -2069,7 +2093,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:24:21Z"
+      "profile_checked_at": "2026-12-11T18:46:19Z"
     },
     {
       "group_id": "cs-137",
@@ -2083,7 +2107,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:24:23Z"
+      "profile_checked_at": "2026-12-11T18:46:20Z"
     },
     {
       "group_id": "cuba",
@@ -2114,7 +2138,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:24Z"
+      "profile_checked_at": "2026-12-11T18:46:21Z"
     },
     {
       "group_id": "curious-worm",
@@ -2133,7 +2157,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:25Z"
+      "profile_checked_at": "2026-12-11T18:46:22Z"
     },
     {
       "group_id": "cybervolk",
@@ -2147,7 +2171,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:27Z"
+      "profile_checked_at": "2026-12-11T18:46:23Z"
     },
     {
       "group_id": "d0glun",
@@ -2166,7 +2190,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:28Z"
+      "profile_checked_at": "2026-12-11T18:46:24Z"
     },
     {
       "group_id": "d1r",
@@ -2185,7 +2209,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:29Z"
+      "profile_checked_at": "2026-12-11T18:46:25Z"
     },
     {
       "group_id": "d4rk4rmy",
@@ -2199,7 +2223,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:24:30Z"
+      "profile_checked_at": "2026-12-11T18:46:26Z"
     },
     {
       "group_id": "daixin",
@@ -2222,7 +2246,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:31Z"
+      "profile_checked_at": "2026-12-11T18:46:27Z"
     },
     {
       "group_id": "dan0n",
@@ -2245,7 +2269,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:32Z"
+      "profile_checked_at": "2026-12-11T18:46:28Z"
     },
     {
       "group_id": "dark-angels",
@@ -2272,7 +2296,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:34Z"
+      "profile_checked_at": "2026-12-11T18:46:30Z"
     },
     {
       "group_id": "dark-project",
@@ -2323,7 +2347,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:35Z"
+      "profile_checked_at": "2026-12-11T18:46:31Z"
     },
     {
       "group_id": "dark-shinigamis",
@@ -2346,7 +2370,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:36Z"
+      "profile_checked_at": "2026-12-11T18:46:32Z"
     },
     {
       "group_id": "darkbit",
@@ -2360,7 +2384,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:24:37Z"
+      "profile_checked_at": "2026-12-11T18:46:33Z"
     },
     {
       "group_id": "darkvault",
@@ -2387,7 +2411,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:39Z"
+      "profile_checked_at": "2026-12-11T18:46:35Z"
     },
     {
       "group_id": "data-exposure-terminal",
@@ -2410,7 +2434,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:40Z"
+      "profile_checked_at": "2026-12-11T18:46:36Z"
     },
     {
       "group_id": "datacarry",
@@ -2429,7 +2453,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:41Z"
+      "profile_checked_at": "2026-12-11T18:46:37Z"
     },
     {
       "group_id": "dataleakes",
@@ -2448,7 +2472,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:42Z"
+      "profile_checked_at": "2026-12-11T18:46:38Z"
     },
     {
       "group_id": "deadlock",
@@ -2467,7 +2491,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:43Z"
+      "profile_checked_at": "2026-12-11T18:46:39Z"
     },
     {
       "group_id": "dedsec",
@@ -2481,7 +2505,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:45Z"
+      "profile_checked_at": "2026-12-11T18:46:40Z"
     },
     {
       "group_id": "desolator",
@@ -2500,7 +2524,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:46Z"
+      "profile_checked_at": "2026-12-11T18:46:41Z"
     },
     {
       "group_id": "destello",
@@ -2519,7 +2543,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:47Z"
+      "profile_checked_at": "2026-12-11T18:46:42Z"
     },
     {
       "group_id": "devman",
@@ -2538,7 +2562,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:48Z"
+      "profile_checked_at": "2026-12-11T18:46:44Z"
     },
     {
       "group_id": "devman-20",
@@ -2561,7 +2585,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:50Z"
+      "profile_checked_at": "2026-12-11T18:46:45Z"
     },
     {
       "group_id": "dhc",
@@ -2580,7 +2604,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:51Z"
+      "profile_checked_at": "2026-12-11T18:46:47Z"
     },
     {
       "group_id": "dire-wolf",
@@ -2599,7 +2623,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:52Z"
+      "profile_checked_at": "2026-12-11T18:46:47Z"
     },
     {
       "group_id": "dispossessor",
@@ -2634,7 +2658,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:54Z"
+      "profile_checked_at": "2026-12-11T18:46:50Z"
     },
     {
       "group_id": "dnwipe",
@@ -2648,7 +2672,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:24:55Z"
+      "profile_checked_at": "2026-12-11T18:46:51Z"
     },
     {
       "group_id": "donex",
@@ -2667,7 +2691,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:57Z"
+      "profile_checked_at": "2026-12-11T18:46:52Z"
     },
     {
       "group_id": "donut-leaks",
@@ -2694,7 +2718,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:58Z"
+      "profile_checked_at": "2026-12-11T18:46:54Z"
     },
     {
       "group_id": "doommageddon",
@@ -2713,7 +2737,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:59Z"
+      "profile_checked_at": "2026-12-11T18:46:54Z"
     },
     {
       "group_id": "dragonforce",
@@ -2732,7 +2756,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:24:59Z"
+      "profile_checked_at": "2026-12-11T18:46:55Z"
     },
     {
       "group_id": "dunghill-leak",
@@ -2755,7 +2779,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:01Z"
+      "profile_checked_at": "2026-12-11T18:46:57Z"
     },
     {
       "group_id": "dysphor1a",
@@ -2774,7 +2798,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:02Z"
+      "profile_checked_at": "2026-12-11T18:46:57Z"
     },
     {
       "group_id": "eclipse",
@@ -2797,7 +2821,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:02Z"
+      "profile_checked_at": "2026-12-11T18:46:58Z"
     },
     {
       "group_id": "eda2",
@@ -2811,7 +2835,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:25:04Z"
+      "profile_checked_at": "2026-12-11T18:46:59Z"
     },
     {
       "group_id": "embargo",
@@ -2830,7 +2854,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:04Z"
+      "profile_checked_at": "2026-12-11T18:47:00Z"
     },
     {
       "group_id": "emperador",
@@ -2849,7 +2873,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:05Z"
+      "profile_checked_at": "2026-12-11T18:47:01Z"
     },
     {
       "group_id": "endurance",
@@ -2872,7 +2896,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:06Z"
+      "profile_checked_at": "2026-12-11T18:47:02Z"
     },
     {
       "group_id": "endzone",
@@ -2891,7 +2915,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:07Z"
+      "profile_checked_at": "2026-12-11T18:47:03Z"
     },
     {
       "group_id": "ethics",
@@ -2910,7 +2934,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:08Z"
+      "profile_checked_at": "2026-12-11T18:47:04Z"
     },
     {
       "group_id": "everest",
@@ -2933,7 +2957,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:09Z"
+      "profile_checked_at": "2026-12-11T18:47:04Z"
     },
     {
       "group_id": "everstake",
@@ -2952,7 +2976,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:09Z"
+      "profile_checked_at": "2026-12-11T18:47:05Z"
     },
     {
       "group_id": "evilmorocco",
@@ -2966,7 +2990,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:11Z"
+      "profile_checked_at": "2026-12-11T18:47:07Z"
     },
     {
       "group_id": "exfilsquad",
@@ -2985,7 +3009,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:12Z"
+      "profile_checked_at": "2026-12-11T18:47:08Z"
     },
     {
       "group_id": "exitium",
@@ -3004,7 +3028,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:12Z"
+      "profile_checked_at": "2026-12-11T18:47:08Z"
     },
     {
       "group_id": "falcon",
@@ -3023,7 +3047,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:13Z"
+      "profile_checked_at": "2026-12-11T18:47:09Z"
     },
     {
       "group_id": "femboysec",
@@ -3037,7 +3061,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:14Z"
+      "profile_checked_at": "2026-12-11T18:47:10Z"
     },
     {
       "group_id": "flocker",
@@ -3056,7 +3080,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:15Z"
+      "profile_checked_at": "2026-12-11T18:47:11Z"
     },
     {
       "group_id": "fog",
@@ -3079,7 +3103,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:17Z"
+      "profile_checked_at": "2026-12-11T18:47:12Z"
     },
     {
       "group_id": "frag",
@@ -3098,7 +3122,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:18Z"
+      "profile_checked_at": "2026-12-11T18:47:14Z"
     },
     {
       "group_id": "free-followers",
@@ -3112,7 +3136,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:25:20Z"
+      "profile_checked_at": "2026-12-11T18:47:15Z"
     },
     {
       "group_id": "fsteam",
@@ -3143,7 +3167,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:21Z"
+      "profile_checked_at": "2026-12-11T18:47:17Z"
     },
     {
       "group_id": "fulcrumsec",
@@ -3174,7 +3198,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:22Z"
+      "profile_checked_at": "2026-12-11T18:47:17Z"
     },
     {
       "group_id": "funksec",
@@ -3237,7 +3261,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:24Z"
+      "profile_checked_at": "2026-12-11T18:47:19Z"
     },
     {
       "group_id": "gammax",
@@ -3256,7 +3280,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:24Z"
+      "profile_checked_at": "2026-12-11T18:47:20Z"
     },
     {
       "group_id": "gd-lockersec",
@@ -3275,7 +3299,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:26Z"
+      "profile_checked_at": "2026-12-11T18:47:20Z"
     },
     {
       "group_id": "genesis",
@@ -3294,7 +3318,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:27Z"
+      "profile_checked_at": "2026-12-11T18:47:21Z"
     },
     {
       "group_id": "ghoshacker",
@@ -3308,7 +3332,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:25:28Z"
+      "profile_checked_at": "2026-12-11T18:47:22Z"
     },
     {
       "group_id": "global",
@@ -3327,7 +3351,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:30Z"
+      "profile_checked_at": "2026-12-11T18:47:24Z"
     },
     {
       "group_id": "global-cybernetic-collective",
@@ -3350,7 +3374,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:30Z"
+      "profile_checked_at": "2026-12-11T18:47:24Z"
     },
     {
       "group_id": "global-secret-group",
@@ -3369,7 +3393,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:31Z"
+      "profile_checked_at": "2026-12-11T18:47:25Z"
     },
     {
       "group_id": "golden-axe",
@@ -3383,7 +3407,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:25:33Z"
+      "profile_checked_at": "2026-12-11T18:47:26Z"
     },
     {
       "group_id": "gpt-lock",
@@ -3402,7 +3426,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:33Z"
+      "profile_checked_at": "2026-12-11T18:47:26Z"
     },
     {
       "group_id": "gunra",
@@ -3421,7 +3445,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:34Z"
+      "profile_checked_at": "2026-12-11T18:47:27Z"
     },
     {
       "group_id": "h4x0r-labb",
@@ -3440,7 +3464,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:35Z"
+      "profile_checked_at": "2026-12-11T18:47:28Z"
     },
     {
       "group_id": "hakuna-matata-17",
@@ -3454,7 +3478,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:25:36Z"
+      "profile_checked_at": "2026-12-11T18:47:29Z"
     },
     {
       "group_id": "handala",
@@ -3513,7 +3537,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:37Z"
+      "profile_checked_at": "2026-12-11T18:47:30Z"
     },
     {
       "group_id": "handsome-boy-hacking-club",
@@ -3536,7 +3560,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:38Z"
+      "profile_checked_at": "2026-12-11T18:47:31Z"
     },
     {
       "group_id": "harunaware",
@@ -3550,7 +3574,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:25:39Z"
+      "profile_checked_at": "2026-12-11T18:47:32Z"
     },
     {
       "group_id": "head-mare",
@@ -3564,7 +3588,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:41Z"
+      "profile_checked_at": "2026-12-11T18:47:33Z"
     },
     {
       "group_id": "helix",
@@ -3583,7 +3607,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:41Z"
+      "profile_checked_at": "2026-12-11T18:47:34Z"
     },
     {
       "group_id": "hellcat",
@@ -3606,7 +3630,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:43Z"
+      "profile_checked_at": "2026-12-11T18:47:36Z"
     },
     {
       "group_id": "helldown",
@@ -3637,7 +3661,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:46Z"
+      "profile_checked_at": "2026-12-11T18:47:37Z"
     },
     {
       "group_id": "hellogookie",
@@ -3656,7 +3680,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:47Z"
+      "profile_checked_at": "2026-12-11T18:47:39Z"
     },
     {
       "group_id": "hidden-tear",
@@ -3670,7 +3694,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:25:49Z"
+      "profile_checked_at": "2026-12-11T18:47:40Z"
     },
     {
       "group_id": "hunters-international",
@@ -3701,7 +3725,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:51Z"
+      "profile_checked_at": "2026-12-11T18:47:42Z"
     },
     {
       "group_id": "hyflock",
@@ -3720,7 +3744,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:52Z"
+      "profile_checked_at": "2026-12-11T18:47:43Z"
     },
     {
       "group_id": "icarus",
@@ -3739,7 +3763,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:53Z"
+      "profile_checked_at": "2026-12-11T18:47:44Z"
     },
     {
       "group_id": "imn-crew",
@@ -3758,7 +3782,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:54Z"
+      "profile_checked_at": "2026-12-11T18:47:44Z"
     },
     {
       "group_id": "imnotavillain",
@@ -3777,7 +3801,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:55Z"
+      "profile_checked_at": "2026-12-11T18:47:45Z"
     },
     {
       "group_id": "inc-ransom",
@@ -3804,7 +3828,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:55Z"
+      "profile_checked_at": "2026-12-11T18:47:46Z"
     },
     {
       "group_id": "inception",
@@ -3823,7 +3847,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:56Z"
+      "profile_checked_at": "2026-12-11T18:47:46Z"
     },
     {
       "group_id": "insane",
@@ -3854,26 +3878,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:57Z"
-    },
-    {
-      "group_id": "insomnia",
-      "name": "Insomnia",
-      "status": "active",
-      "types": "Data Broker",
-      "first_seen": "October 2025",
-      "last_seen": null,
-      "profile_url": "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/insomnia",
-      "leak_sites": [
-        {
-          "kind": "onion",
-          "url": "http://i62huw7ve22rpyw6lnq3kmfump2dmsg4xpveec3ere73njwatrz74gad.onion/"
-        }
-      ],
-      "profile_status": "ok",
-      "leak_sites_scope": "extortion_links",
-      "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:58Z"
+      "profile_checked_at": "2026-12-11T18:47:48Z"
     },
     {
       "group_id": "interlock",
@@ -3892,7 +3897,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:25:59Z"
+      "profile_checked_at": "2026-12-11T18:47:49Z"
     },
     {
       "group_id": "irleaks",
@@ -3906,7 +3911,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:01Z"
+      "profile_checked_at": "2026-12-11T18:47:50Z"
     },
     {
       "group_id": "j-group",
@@ -3925,7 +3930,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:02Z"
+      "profile_checked_at": "2026-12-11T18:47:52Z"
     },
     {
       "group_id": "jadepuffer",
@@ -3939,7 +3944,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:26:03Z"
+      "profile_checked_at": "2026-12-11T18:47:53Z"
     },
     {
       "group_id": "jinn",
@@ -3953,7 +3958,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:26:05Z"
+      "profile_checked_at": "2026-12-11T18:47:54Z"
     },
     {
       "group_id": "juicylemon",
@@ -3967,7 +3972,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:26:06Z"
+      "profile_checked_at": "2026-12-11T18:47:55Z"
     },
     {
       "group_id": "kairos",
@@ -3986,7 +3991,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:07Z"
+      "profile_checked_at": "2026-12-11T18:47:56Z"
     },
     {
       "group_id": "karakurt",
@@ -4017,7 +4022,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:08Z"
+      "profile_checked_at": "2026-12-11T18:47:57Z"
     },
     {
       "group_id": "kashimaware",
@@ -4031,7 +4036,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:26:09Z"
+      "profile_checked_at": "2026-12-11T18:47:58Z"
     },
     {
       "group_id": "kawa4096",
@@ -4054,7 +4059,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:11Z"
+      "profile_checked_at": "2026-12-11T18:47:59Z"
     },
     {
       "group_id": "kazu",
@@ -4073,7 +4078,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:12Z"
+      "profile_checked_at": "2026-12-11T18:48:00Z"
     },
     {
       "group_id": "kill-security",
@@ -4092,7 +4097,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:14Z"
+      "profile_checked_at": "2026-12-11T18:48:02Z"
     },
     {
       "group_id": "killada",
@@ -4131,7 +4136,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:15Z"
+      "profile_checked_at": "2026-12-11T18:48:02Z"
     },
     {
       "group_id": "killsecurity-30",
@@ -4150,7 +4155,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:16Z"
+      "profile_checked_at": "2026-12-11T18:48:04Z"
     },
     {
       "group_id": "kittykatkrew",
@@ -4173,7 +4178,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:18Z"
+      "profile_checked_at": "2026-12-11T18:48:05Z"
     },
     {
       "group_id": "knight",
@@ -4196,7 +4201,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:19Z"
+      "profile_checked_at": "2026-12-11T18:48:06Z"
     },
     {
       "group_id": "kotik",
@@ -4215,7 +4220,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:20Z"
+      "profile_checked_at": "2026-12-11T18:48:07Z"
     },
     {
       "group_id": "kraken",
@@ -4234,7 +4239,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:21Z"
+      "profile_checked_at": "2026-12-11T18:48:08Z"
     },
     {
       "group_id": "krybit",
@@ -4265,7 +4270,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:22Z"
+      "profile_checked_at": "2026-12-11T18:48:09Z"
     },
     {
       "group_id": "kryptos",
@@ -4284,7 +4289,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:23Z"
+      "profile_checked_at": "2026-12-11T18:48:10Z"
     },
     {
       "group_id": "kyber",
@@ -4307,7 +4312,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:24Z"
+      "profile_checked_at": "2026-12-11T18:48:11Z"
     },
     {
       "group_id": "l-blog",
@@ -4326,7 +4331,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:24Z"
+      "profile_checked_at": "2026-12-11T18:48:12Z"
     },
     {
       "group_id": "la-piovra",
@@ -4349,7 +4354,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:26Z"
+      "profile_checked_at": "2026-12-11T18:48:13Z"
     },
     {
       "group_id": "lamashtu",
@@ -4368,7 +4373,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:26Z"
+      "profile_checked_at": "2026-12-11T18:48:14Z"
     },
     {
       "group_id": "lapsus-0",
@@ -4407,7 +4412,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:27Z"
+      "profile_checked_at": "2026-12-11T18:48:14Z"
     },
     {
       "group_id": "lapsus-chapter-ii",
@@ -4421,7 +4426,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:28Z"
+      "profile_checked_at": "2026-12-11T18:48:15Z"
     },
     {
       "group_id": "leak-bazaar",
@@ -4440,7 +4445,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:28Z"
+      "profile_checked_at": "2026-12-11T18:48:16Z"
     },
     {
       "group_id": "leakeddata",
@@ -4463,7 +4468,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:29Z"
+      "profile_checked_at": "2026-12-11T18:48:17Z"
     },
     {
       "group_id": "leaknet",
@@ -4482,7 +4487,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:30Z"
+      "profile_checked_at": "2026-12-11T18:48:17Z"
     },
     {
       "group_id": "leakthemall",
@@ -4496,7 +4501,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:26:31Z"
+      "profile_checked_at": "2026-12-11T18:48:19Z"
     },
     {
       "group_id": "leek-road",
@@ -4515,7 +4520,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:32Z"
+      "profile_checked_at": "2026-12-11T18:48:20Z"
     },
     {
       "group_id": "lilith",
@@ -4529,7 +4534,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:26:33Z"
+      "profile_checked_at": "2026-12-11T18:48:21Z"
     },
     {
       "group_id": "linkc",
@@ -4548,7 +4553,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:35Z"
+      "profile_checked_at": "2026-12-11T18:48:22Z"
     },
     {
       "group_id": "lockbit-30",
@@ -4859,7 +4864,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:37Z"
+      "profile_checked_at": "2026-12-11T18:48:24Z"
     },
     {
       "group_id": "lockbit-40",
@@ -4906,7 +4911,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:38Z"
+      "profile_checked_at": "2026-12-11T18:48:25Z"
     },
     {
       "group_id": "lockbit-50",
@@ -4925,7 +4930,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:39Z"
+      "profile_checked_at": "2026-12-11T18:48:26Z"
     },
     {
       "group_id": "lockfile",
@@ -4944,7 +4949,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:41Z"
+      "profile_checked_at": "2026-12-11T18:48:27Z"
     },
     {
       "group_id": "loki",
@@ -4963,7 +4968,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:42Z"
+      "profile_checked_at": "2026-12-11T18:48:29Z"
     },
     {
       "group_id": "lorenz",
@@ -4982,7 +4987,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:43Z"
+      "profile_checked_at": "2026-12-11T18:48:30Z"
     },
     {
       "group_id": "losttrust",
@@ -5001,7 +5006,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:45Z"
+      "profile_checked_at": "2026-12-11T18:48:32Z"
     },
     {
       "group_id": "lunalock",
@@ -5020,7 +5025,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:46Z"
+      "profile_checked_at": "2026-12-11T18:48:32Z"
     },
     {
       "group_id": "lynx",
@@ -5055,7 +5060,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:47Z"
+      "profile_checked_at": "2026-12-11T18:48:33Z"
     },
     {
       "group_id": "m3rx",
@@ -5074,7 +5079,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:48Z"
+      "profile_checked_at": "2026-12-11T18:48:34Z"
     },
     {
       "group_id": "maddll32",
@@ -5093,7 +5098,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:50Z"
+      "profile_checked_at": "2026-12-11T18:48:35Z"
     },
     {
       "group_id": "majinahanashi",
@@ -5116,7 +5121,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:50Z"
+      "profile_checked_at": "2026-12-11T18:48:36Z"
     },
     {
       "group_id": "makeisraelgreatagain",
@@ -5135,7 +5140,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:52Z"
+      "profile_checked_at": "2026-12-11T18:48:37Z"
     },
     {
       "group_id": "malaslocker",
@@ -5154,7 +5159,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:53Z"
+      "profile_checked_at": "2026-12-11T18:48:40Z"
     },
     {
       "group_id": "malek-team",
@@ -5177,7 +5182,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:54Z"
+      "profile_checked_at": "2026-12-11T18:48:42Z"
     },
     {
       "group_id": "mallox",
@@ -5191,7 +5196,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:26:55Z"
+      "profile_checked_at": "2026-12-11T18:48:43Z"
     },
     {
       "group_id": "medusa-blog",
@@ -5218,7 +5223,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:56Z"
+      "profile_checked_at": "2026-12-11T18:48:44Z"
     },
     {
       "group_id": "medusalocker",
@@ -5232,7 +5237,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:26:57Z"
+      "profile_checked_at": "2026-12-11T18:48:44Z"
     },
     {
       "group_id": "file-manager",
@@ -5251,7 +5256,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:26:57Z"
+      "profile_checked_at": "2026-12-11T18:48:45Z"
     },
     {
       "group_id": "meow-leaks",
@@ -5274,7 +5279,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:00Z"
+      "profile_checked_at": "2026-12-11T18:48:47Z"
     },
     {
       "group_id": "meow",
@@ -5288,7 +5293,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:01Z"
+      "profile_checked_at": "2026-12-11T18:48:48Z"
     },
     {
       "group_id": "meowciety403",
@@ -5307,7 +5312,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:02Z"
+      "profile_checked_at": "2026-12-11T18:48:49Z"
     },
     {
       "group_id": "metaencryptor",
@@ -5326,7 +5331,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:03Z"
+      "profile_checked_at": "2026-12-11T18:48:50Z"
     },
     {
       "group_id": "mike-tyson",
@@ -5340,7 +5345,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:04Z"
+      "profile_checked_at": "2026-12-11T18:48:51Z"
     },
     {
       "group_id": "mimic",
@@ -5354,7 +5359,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:07Z"
+      "profile_checked_at": "2026-12-11T18:48:54Z"
     },
     {
       "group_id": "mimic-builder",
@@ -5368,7 +5373,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:08Z"
+      "profile_checked_at": "2026-12-11T18:48:55Z"
     },
     {
       "group_id": "mimori",
@@ -5382,7 +5387,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:09Z"
+      "profile_checked_at": "2026-12-11T18:48:56Z"
     },
     {
       "group_id": "minteye",
@@ -5405,7 +5410,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:10Z"
+      "profile_checked_at": "2026-12-11T18:48:57Z"
     },
     {
       "group_id": "mnt6",
@@ -5424,7 +5429,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:11Z"
+      "profile_checked_at": "2026-12-11T18:48:58Z"
     },
     {
       "group_id": "mogilevich",
@@ -5443,7 +5448,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:13Z"
+      "profile_checked_at": "2026-12-11T18:49:00Z"
     },
     {
       "group_id": "money-message",
@@ -5457,7 +5462,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:13Z"
+      "profile_checked_at": "2026-12-11T18:49:01Z"
     },
     {
       "group_id": "monti",
@@ -5488,7 +5493,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:15Z"
+      "profile_checked_at": "2026-12-11T18:49:02Z"
     },
     {
       "group_id": "morpheus",
@@ -5507,7 +5512,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:15Z"
+      "profile_checked_at": "2026-12-11T18:49:03Z"
     },
     {
       "group_id": "mortalkombat",
@@ -5521,7 +5526,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:17Z"
+      "profile_checked_at": "2026-12-11T18:49:04Z"
     },
     {
       "group_id": "moses-staff",
@@ -5544,7 +5549,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:18Z"
+      "profile_checked_at": "2026-12-11T18:49:05Z"
     },
     {
       "group_id": "ms13-089",
@@ -5563,7 +5568,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:19Z"
+      "profile_checked_at": "2026-12-11T18:49:05Z"
     },
     {
       "group_id": "n0n",
@@ -5582,7 +5587,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:20Z"
+      "profile_checked_at": "2026-12-11T18:49:06Z"
     },
     {
       "group_id": "nailaolocker",
@@ -5596,7 +5601,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:21Z"
+      "profile_checked_at": "2026-12-11T18:49:08Z"
     },
     {
       "group_id": "nasir",
@@ -5619,7 +5624,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:22Z"
+      "profile_checked_at": "2026-12-11T18:49:08Z"
     },
     {
       "group_id": "nb65",
@@ -5633,7 +5638,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:22Z"
+      "profile_checked_at": "2026-12-11T18:49:10Z"
     },
     {
       "group_id": "netrunner",
@@ -5652,7 +5657,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:23Z"
+      "profile_checked_at": "2026-12-11T18:49:11Z"
     },
     {
       "group_id": "nevada",
@@ -5666,7 +5671,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:25Z"
+      "profile_checked_at": "2026-12-11T18:49:12Z"
     },
     {
       "group_id": "nightsky",
@@ -5685,7 +5690,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:25Z"
+      "profile_checked_at": "2026-12-11T18:49:13Z"
     },
     {
       "group_id": "nightspire",
@@ -5704,7 +5709,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:26Z"
+      "profile_checked_at": "2026-12-11T18:49:14Z"
     },
     {
       "group_id": "nitrogen",
@@ -5723,7 +5728,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:27Z"
+      "profile_checked_at": "2026-12-11T18:49:15Z"
     },
     {
       "group_id": "no-name",
@@ -5758,7 +5763,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:28Z"
+      "profile_checked_at": "2026-12-11T18:49:16Z"
     },
     {
       "group_id": "noescape",
@@ -5777,7 +5782,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:30Z"
+      "profile_checked_at": "2026-12-11T18:49:17Z"
     },
     {
       "group_id": "nokoyawa",
@@ -5791,7 +5796,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:31Z"
+      "profile_checked_at": "2026-12-11T18:49:19Z"
     },
     {
       "group_id": "nokoyawa-11",
@@ -5805,7 +5810,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:33Z"
+      "profile_checked_at": "2026-12-11T18:49:20Z"
     },
     {
       "group_id": "nokoyawa-20",
@@ -5819,7 +5824,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:33Z"
+      "profile_checked_at": "2026-12-11T18:49:21Z"
     },
     {
       "group_id": "nova",
@@ -5846,7 +5851,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:34Z"
+      "profile_checked_at": "2026-12-11T18:49:22Z"
     },
     {
       "group_id": "nullbulge",
@@ -5881,7 +5886,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:36Z"
+      "profile_checked_at": "2026-12-11T18:49:24Z"
     },
     {
       "group_id": "obscura",
@@ -5900,7 +5905,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:37Z"
+      "profile_checked_at": "2026-12-11T18:49:25Z"
     },
     {
       "group_id": "obsoft",
@@ -5919,7 +5924,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:38Z"
+      "profile_checked_at": "2026-12-11T18:49:26Z"
     },
     {
       "group_id": "orca",
@@ -5938,7 +5943,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:39Z"
+      "profile_checked_at": "2026-12-11T18:49:27Z"
     },
     {
       "group_id": "orion-leaks",
@@ -5957,7 +5962,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:40Z"
+      "profile_checked_at": "2026-12-11T18:49:28Z"
     },
     {
       "group_id": "orova",
@@ -5976,7 +5981,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:40Z"
+      "profile_checked_at": "2026-12-11T18:49:28Z"
     },
     {
       "group_id": "osiris",
@@ -5999,7 +6004,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:42Z"
+      "profile_checked_at": "2026-12-11T18:49:30Z"
     },
     {
       "group_id": "osiris2026",
@@ -6018,7 +6023,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:43Z"
+      "profile_checked_at": "2026-12-11T18:49:30Z"
     },
     {
       "group_id": "ox-thief",
@@ -6037,7 +6042,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:44Z"
+      "profile_checked_at": "2026-12-11T18:49:32Z"
     },
     {
       "group_id": "pacman",
@@ -6051,7 +6056,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:46Z"
+      "profile_checked_at": "2026-12-11T18:49:33Z"
     },
     {
       "group_id": "pandora",
@@ -6070,7 +6075,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:46Z"
+      "profile_checked_at": "2026-12-11T18:49:34Z"
     },
     {
       "group_id": "panzer",
@@ -6089,7 +6094,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:47Z"
+      "profile_checked_at": "2026-12-11T18:49:35Z"
     },
     {
       "group_id": "partyticket",
@@ -6103,7 +6108,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:48Z"
+      "profile_checked_at": "2026-12-11T18:49:37Z"
     },
     {
       "group_id": "payload",
@@ -6122,7 +6127,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:49Z"
+      "profile_checked_at": "2026-12-11T18:49:37Z"
     },
     {
       "group_id": "payouts-king",
@@ -6145,7 +6150,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:50Z"
+      "profile_checked_at": "2026-12-11T18:49:38Z"
     },
     {
       "group_id": "pear",
@@ -6176,7 +6181,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:51Z"
+      "profile_checked_at": "2026-12-11T18:49:39Z"
     },
     {
       "group_id": "philadelphia",
@@ -6190,7 +6195,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:52Z"
+      "profile_checked_at": "2026-12-11T18:49:40Z"
     },
     {
       "group_id": "pixelleaks",
@@ -6209,7 +6214,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:53Z"
+      "profile_checked_at": "2026-12-11T18:49:41Z"
     },
     {
       "group_id": "pizzacrypts",
@@ -6223,7 +6228,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:54Z"
+      "profile_checked_at": "2026-12-11T18:49:42Z"
     },
     {
       "group_id": "pizzaransom",
@@ -6237,7 +6242,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:27:55Z"
+      "profile_checked_at": "2026-12-11T18:49:44Z"
     },
     {
       "group_id": "play",
@@ -6260,7 +6265,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:56Z"
+      "profile_checked_at": "2026-12-11T18:49:44Z"
     },
     {
       "group_id": "playboy-locker",
@@ -6279,7 +6284,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:57Z"
+      "profile_checked_at": "2026-12-11T18:49:46Z"
     },
     {
       "group_id": "popcorn-time",
@@ -6302,7 +6307,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:27:59Z"
+      "profile_checked_at": "2026-12-11T18:49:47Z"
     },
     {
       "group_id": "prestige",
@@ -6316,7 +6321,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:28:00Z"
+      "profile_checked_at": "2026-12-11T18:49:48Z"
     },
     {
       "group_id": "prinz-eugen",
@@ -6347,7 +6352,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:01Z"
+      "profile_checked_at": "2026-12-11T18:49:49Z"
     },
     {
       "group_id": "pryx",
@@ -6366,7 +6371,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:02Z"
+      "profile_checked_at": "2026-12-11T18:49:50Z"
     },
     {
       "group_id": "puppeteer",
@@ -6385,7 +6390,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:03Z"
+      "profile_checked_at": "2026-12-11T18:49:51Z"
     },
     {
       "group_id": "putin",
@@ -6399,7 +6404,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:04Z"
+      "profile_checked_at": "2026-12-11T18:49:52Z"
     },
     {
       "group_id": "qilin",
@@ -6422,7 +6427,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:05Z"
+      "profile_checked_at": "2026-12-11T18:49:53Z"
     },
     {
       "group_id": "qiulong",
@@ -6441,7 +6446,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:06Z"
+      "profile_checked_at": "2026-12-11T18:49:54Z"
     },
     {
       "group_id": "quantum-locker",
@@ -6460,7 +6465,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:08Z"
+      "profile_checked_at": "2026-12-11T18:49:55Z"
     },
     {
       "group_id": "ra-group",
@@ -6491,7 +6496,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:10Z"
+      "profile_checked_at": "2026-12-11T18:49:57Z"
     },
     {
       "group_id": "rabbit-hole",
@@ -6510,7 +6515,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:11Z"
+      "profile_checked_at": "2026-12-11T18:49:58Z"
     },
     {
       "group_id": "radar",
@@ -6537,7 +6542,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:12Z"
+      "profile_checked_at": "2026-12-11T18:49:59Z"
     },
     {
       "group_id": "radiant-group",
@@ -6556,7 +6561,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:13Z"
+      "profile_checked_at": "2026-12-11T18:50:00Z"
     },
     {
       "group_id": "ragnar-locker",
@@ -6575,7 +6580,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:15Z"
+      "profile_checked_at": "2026-12-11T18:50:01Z"
     },
     {
       "group_id": "ralord",
@@ -6602,7 +6607,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:16Z"
+      "profile_checked_at": "2026-12-11T18:50:03Z"
     },
     {
       "group_id": "rancoz",
@@ -6633,7 +6638,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:17Z"
+      "profile_checked_at": "2026-12-11T18:50:04Z"
     },
     {
       "group_id": "ranion",
@@ -6656,7 +6661,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:19Z"
+      "profile_checked_at": "2026-12-11T18:50:05Z"
     },
     {
       "group_id": "ransomboggs",
@@ -6670,7 +6675,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:28:20Z"
+      "profile_checked_at": "2026-12-11T18:50:07Z"
     },
     {
       "group_id": "ransomcortex",
@@ -6689,7 +6694,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:21Z"
+      "profile_checked_at": "2026-12-11T18:50:08Z"
     },
     {
       "group_id": "ransomedvc",
@@ -6716,7 +6721,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:23Z"
+      "profile_checked_at": "2026-12-11T18:50:10Z"
     },
     {
       "group_id": "ransomexx",
@@ -6730,7 +6735,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:28:25Z"
+      "profile_checked_at": "2026-12-11T18:50:12Z"
     },
     {
       "group_id": "ransomexx2",
@@ -6744,7 +6749,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:28:25Z"
+      "profile_checked_at": "2026-12-11T18:50:12Z"
     },
     {
       "group_id": "ransomhouse",
@@ -6763,7 +6768,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:26Z"
+      "profile_checked_at": "2026-12-11T18:50:13Z"
     },
     {
       "group_id": "ransomhub",
@@ -6794,7 +6799,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:27Z"
+      "profile_checked_at": "2026-12-11T18:50:14Z"
     },
     {
       "group_id": "rebornvc",
@@ -6813,7 +6818,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:29Z"
+      "profile_checked_at": "2026-12-11T18:50:15Z"
     },
     {
       "group_id": "red",
@@ -6832,7 +6837,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:29Z"
+      "profile_checked_at": "2026-12-11T18:50:16Z"
     },
     {
       "group_id": "redact",
@@ -6855,7 +6860,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:30Z"
+      "profile_checked_at": "2026-12-11T18:50:17Z"
     },
     {
       "group_id": "redalert",
@@ -6869,7 +6874,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:28:32Z"
+      "profile_checked_at": "2026-12-11T18:50:18Z"
     },
     {
       "group_id": "redwire",
@@ -6892,7 +6897,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:32Z"
+      "profile_checked_at": "2026-12-11T18:50:19Z"
     },
     {
       "group_id": "rensenware",
@@ -6906,7 +6911,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:28:33Z"
+      "profile_checked_at": "2026-12-11T18:50:20Z"
     },
     {
       "group_id": "reynolds",
@@ -6925,7 +6930,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:34Z"
+      "profile_checked_at": "2026-12-11T18:50:21Z"
     },
     {
       "group_id": "rhysida",
@@ -6948,7 +6953,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:35Z"
+      "profile_checked_at": "2026-12-11T18:50:22Z"
     },
     {
       "group_id": "robbinhood",
@@ -6962,7 +6967,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:28:37Z"
+      "profile_checked_at": "2026-12-11T18:50:23Z"
     },
     {
       "group_id": "rook",
@@ -6981,7 +6986,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:38Z"
+      "profile_checked_at": "2026-12-11T18:50:25Z"
     },
     {
       "group_id": "root",
@@ -6995,7 +7000,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:28:39Z"
+      "profile_checked_at": "2026-12-11T18:50:26Z"
     },
     {
       "group_id": "royal",
@@ -7034,7 +7039,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:41Z"
+      "profile_checked_at": "2026-12-11T18:50:27Z"
     },
     {
       "group_id": "ruransom",
@@ -7048,7 +7053,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:28:43Z"
+      "profile_checked_at": "2026-12-11T18:50:29Z"
     },
     {
       "group_id": "run-some-wares",
@@ -7075,7 +7080,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:44Z"
+      "profile_checked_at": "2026-12-11T18:50:30Z"
     },
     {
       "group_id": "safepay",
@@ -7098,7 +7103,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:45Z"
+      "profile_checked_at": "2026-12-11T18:50:31Z"
     },
     {
       "group_id": "sarcoma",
@@ -7173,7 +7178,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:46Z"
+      "profile_checked_at": "2026-12-11T18:50:31Z"
     },
     {
       "group_id": "satan-20",
@@ -7192,7 +7197,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:47Z"
+      "profile_checked_at": "2026-12-11T18:50:32Z"
     },
     {
       "group_id": "scarecrow-2022",
@@ -7206,7 +7211,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:28:48Z"
+      "profile_checked_at": "2026-12-11T18:50:33Z"
     },
     {
       "group_id": "scarlettgroup",
@@ -7225,7 +7230,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:49Z"
+      "profile_checked_at": "2026-12-11T18:50:34Z"
     },
     {
       "group_id": "scattered-lapsus-hunters",
@@ -7252,7 +7257,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:51Z"
+      "profile_checked_at": "2026-12-11T18:50:36Z"
     },
     {
       "group_id": "secp0",
@@ -7279,7 +7284,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:51Z"
+      "profile_checked_at": "2026-12-11T18:50:37Z"
     },
     {
       "group_id": "securotrop",
@@ -7298,7 +7303,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:52Z"
+      "profile_checked_at": "2026-12-11T18:50:37Z"
     },
     {
       "group_id": "sensayq",
@@ -7321,7 +7326,26 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:54Z"
+      "profile_checked_at": "2026-12-11T18:50:39Z"
+    },
+    {
+      "group_id": "settra",
+      "name": "SETTRA",
+      "status": "active",
+      "types": "Data Broker",
+      "first_seen": "June 2026",
+      "last_seen": null,
+      "profile_url": "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/settra",
+      "leak_sites": [
+        {
+          "kind": "onion",
+          "url": "http://settra5ldqwgtw5q7z5awbsvlksakyfojuc5slgrz5lvapune4fantqd.onion/"
+        }
+      ],
+      "profile_status": "ok",
+      "leak_sites_scope": "extortion_links",
+      "leak_sites_status": "ok",
+      "profile_checked_at": "2026-12-11T18:50:39Z"
     },
     {
       "group_id": "sevyware",
@@ -7340,7 +7364,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:55Z"
+      "profile_checked_at": "2026-12-11T18:50:40Z"
     },
     {
       "group_id": "shadow",
@@ -7371,7 +7395,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:56Z"
+      "profile_checked_at": "2026-12-11T18:50:41Z"
     },
     {
       "group_id": "shadowbyt3",
@@ -7406,7 +7430,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:57Z"
+      "profile_checked_at": "2026-12-11T18:50:42Z"
     },
     {
       "group_id": "shiba",
@@ -7425,7 +7449,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:57Z"
+      "profile_checked_at": "2026-12-11T18:50:43Z"
     },
     {
       "group_id": "shinyhunters",
@@ -7452,7 +7476,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:28:58Z"
+      "profile_checked_at": "2026-12-11T18:50:43Z"
     },
     {
       "group_id": "sicari",
@@ -7491,7 +7515,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:00Z"
+      "profile_checked_at": "2026-12-11T18:50:45Z"
     },
     {
       "group_id": "siegedsec",
@@ -7522,7 +7546,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:01Z"
+      "profile_checked_at": "2026-12-11T18:50:46Z"
     },
     {
       "group_id": "silent",
@@ -7541,7 +7565,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:02Z"
+      "profile_checked_at": "2026-12-11T18:50:47Z"
     },
     {
       "group_id": "sinobi",
@@ -7584,7 +7608,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:04Z"
+      "profile_checked_at": "2026-12-11T18:50:48Z"
     },
     {
       "group_id": "skira-team",
@@ -7603,7 +7627,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:05Z"
+      "profile_checked_at": "2026-12-11T18:50:49Z"
     },
     {
       "group_id": "slug",
@@ -7622,7 +7646,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:07Z"
+      "profile_checked_at": "2026-12-11T18:50:50Z"
     },
     {
       "group_id": "snatch",
@@ -7657,7 +7681,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:08Z"
+      "profile_checked_at": "2026-12-11T18:50:52Z"
     },
     {
       "group_id": "somnia",
@@ -7671,7 +7695,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:29:10Z"
+      "profile_checked_at": "2026-12-11T18:50:53Z"
     },
     {
       "group_id": "sonshi",
@@ -7685,7 +7709,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:29:11Z"
+      "profile_checked_at": "2026-12-11T18:50:54Z"
     },
     {
       "group_id": "sorry-worm",
@@ -7699,7 +7723,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:29:13Z"
+      "profile_checked_at": "2026-12-11T18:50:55Z"
     },
     {
       "group_id": "soul-group",
@@ -7713,7 +7737,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:14Z"
+      "profile_checked_at": "2026-12-11T18:50:56Z"
     },
     {
       "group_id": "sovcali",
@@ -7732,7 +7756,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:15Z"
+      "profile_checked_at": "2026-12-11T18:50:56Z"
     },
     {
       "group_id": "space-bears",
@@ -7751,7 +7775,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:16Z"
+      "profile_checked_at": "2026-12-11T18:50:57Z"
     },
     {
       "group_id": "spirals",
@@ -7770,7 +7794,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:16Z"
+      "profile_checked_at": "2026-12-11T18:50:58Z"
     },
     {
       "group_id": "spy-corporate",
@@ -7789,7 +7813,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:18Z"
+      "profile_checked_at": "2026-12-11T18:50:59Z"
     },
     {
       "group_id": "stampado",
@@ -7803,7 +7827,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:29:19Z"
+      "profile_checked_at": "2026-12-11T18:51:01Z"
     },
     {
       "group_id": "storm",
@@ -7822,7 +7846,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:20Z"
+      "profile_checked_at": "2026-12-11T18:51:01Z"
     },
     {
       "group_id": "stormous",
@@ -7853,7 +7877,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:21Z"
+      "profile_checked_at": "2026-12-11T18:51:02Z"
     },
     {
       "group_id": "takahashi",
@@ -7872,7 +7896,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:22Z"
+      "profile_checked_at": "2026-12-11T18:51:03Z"
     },
     {
       "group_id": "team-xxx",
@@ -7891,7 +7915,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:23Z"
+      "profile_checked_at": "2026-12-11T18:51:04Z"
     },
     {
       "group_id": "tengu",
@@ -7914,7 +7938,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:25Z"
+      "profile_checked_at": "2026-12-11T18:51:06Z"
     },
     {
       "group_id": "termite",
@@ -7933,7 +7957,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:26Z"
+      "profile_checked_at": "2026-12-11T18:51:06Z"
     },
     {
       "group_id": "cabal",
@@ -7952,7 +7976,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:26Z"
+      "profile_checked_at": "2026-12-11T18:51:07Z"
     },
     {
       "group_id": "gentlemen",
@@ -7975,7 +7999,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:27Z"
+      "profile_checked_at": "2026-12-11T18:51:08Z"
     },
     {
       "group_id": "green-blood-group",
@@ -7998,7 +8022,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:28Z"
+      "profile_checked_at": "2026-12-11T18:51:08Z"
     },
     {
       "group_id": "seven-deadly-sins",
@@ -8017,7 +8041,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:29Z"
+      "profile_checked_at": "2026-12-11T18:51:09Z"
     },
     {
       "group_id": "syndicate",
@@ -8036,7 +8060,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:30Z"
+      "profile_checked_at": "2026-12-11T18:51:10Z"
     },
     {
       "group_id": "threat-market",
@@ -8055,7 +8079,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:31Z"
+      "profile_checked_at": "2026-12-11T18:51:10Z"
     },
     {
       "group_id": "threeam",
@@ -8074,7 +8098,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:32Z"
+      "profile_checked_at": "2026-12-11T18:51:11Z"
     },
     {
       "group_id": "timc",
@@ -8093,7 +8117,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:33Z"
+      "profile_checked_at": "2026-12-11T18:51:12Z"
     },
     {
       "group_id": "titan",
@@ -8124,7 +8148,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:33Z"
+      "profile_checked_at": "2026-12-11T18:51:13Z"
     },
     {
       "group_id": "tortilla",
@@ -8138,7 +8162,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:29:35Z"
+      "profile_checked_at": "2026-12-11T18:51:14Z"
     },
     {
       "group_id": "toufan",
@@ -8157,7 +8181,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:35Z"
+      "profile_checked_at": "2026-12-11T18:51:15Z"
     },
     {
       "group_id": "tridentlocker",
@@ -8176,7 +8200,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:36Z"
+      "profile_checked_at": "2026-12-11T18:51:15Z"
     },
     {
       "group_id": "trigona",
@@ -8207,7 +8231,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:37Z"
+      "profile_checked_at": "2026-12-11T18:51:17Z"
     },
     {
       "group_id": "trinitylock",
@@ -8230,7 +8254,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:39Z"
+      "profile_checked_at": "2026-12-11T18:51:18Z"
     },
     {
       "group_id": "triple-x",
@@ -8249,7 +8273,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:39Z"
+      "profile_checked_at": "2026-12-11T18:51:19Z"
     },
     {
       "group_id": "trisec",
@@ -8276,7 +8300,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:41Z"
+      "profile_checked_at": "2026-12-11T18:51:20Z"
     },
     {
       "group_id": "u-bomb",
@@ -8307,7 +8331,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:42Z"
+      "profile_checked_at": "2026-12-11T18:51:22Z"
     },
     {
       "group_id": "ulose",
@@ -8326,7 +8350,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:42Z"
+      "profile_checked_at": "2026-12-11T18:51:22Z"
     },
     {
       "group_id": "umbra",
@@ -8345,7 +8369,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:43Z"
+      "profile_checked_at": "2026-12-11T18:51:23Z"
     },
     {
       "group_id": "underground",
@@ -8364,7 +8388,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:44Z"
+      "profile_checked_at": "2026-12-11T18:51:24Z"
     },
     {
       "group_id": "unsafe",
@@ -8383,7 +8407,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:45Z"
+      "profile_checked_at": "2026-12-11T18:51:25Z"
     },
     {
       "group_id": "v-vendetta",
@@ -8418,7 +8442,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:46Z"
+      "profile_checked_at": "2026-12-11T18:51:26Z"
     },
     {
       "group_id": "valencia",
@@ -8437,7 +8461,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:47Z"
+      "profile_checked_at": "2026-12-11T18:51:27Z"
     },
     {
       "group_id": "vanhelsing",
@@ -8464,7 +8488,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:49Z"
+      "profile_checked_at": "2026-12-11T18:51:28Z"
     },
     {
       "group_id": "vanir-group",
@@ -8483,7 +8507,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:51Z"
+      "profile_checked_at": "2026-12-11T18:51:29Z"
     },
     {
       "group_id": "vect",
@@ -8502,7 +8526,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:52Z"
+      "profile_checked_at": "2026-12-11T18:51:31Z"
     },
     {
       "group_id": "vect-20",
@@ -8521,7 +8545,30 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:54Z"
+      "profile_checked_at": "2026-12-11T18:51:32Z"
+    },
+    {
+      "group_id": "ven0m",
+      "name": "VEN0M",
+      "status": "active",
+      "types": "Crypto-Ransomware, Data Broker",
+      "first_seen": "November 2026",
+      "last_seen": null,
+      "profile_url": "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/ven0m",
+      "leak_sites": [
+        {
+          "kind": "onion",
+          "url": "http://34u6q7tpgeosxhpow4yso3r2oa5odaaafh4uuflc7lp7wamlyvbenaid.onion/"
+        },
+        {
+          "kind": "onion",
+          "url": "http://p7zgn7ykqtdcg62z4mic7f6a4l5m7z6rvyruoml2h6cbj2yq73t4i3yd.onion/"
+        }
+      ],
+      "profile_status": "ok",
+      "leak_sites_scope": "extortion_links",
+      "leak_sites_status": "ok",
+      "profile_checked_at": "2026-12-11T18:51:33Z"
     },
     {
       "group_id": "venus",
@@ -8535,7 +8582,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:29:54Z"
+      "profile_checked_at": "2026-12-11T18:51:34Z"
     },
     {
       "group_id": "vexy",
@@ -8554,7 +8601,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:55Z"
+      "profile_checked_at": "2026-12-11T18:51:35Z"
     },
     {
       "group_id": "vice-society",
@@ -8597,7 +8644,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:56Z"
+      "profile_checked_at": "2026-12-11T18:51:36Z"
     },
     {
       "group_id": "virlock",
@@ -8611,7 +8658,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:29:58Z"
+      "profile_checked_at": "2026-12-11T18:51:38Z"
     },
     {
       "group_id": "vortex",
@@ -8630,7 +8677,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:59Z"
+      "profile_checked_at": "2026-12-11T18:51:38Z"
     },
     {
       "group_id": "vypr",
@@ -8649,7 +8696,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:29:59Z"
+      "profile_checked_at": "2026-12-11T18:51:39Z"
     },
     {
       "group_id": "wa",
@@ -8668,7 +8715,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:30:00Z"
+      "profile_checked_at": "2026-12-11T18:51:40Z"
     },
     {
       "group_id": "wagner-0",
@@ -8682,7 +8729,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:30:02Z"
+      "profile_checked_at": "2026-12-11T18:51:41Z"
     },
     {
       "group_id": "wallstreet",
@@ -8701,7 +8748,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:30:02Z"
+      "profile_checked_at": "2026-12-11T18:51:42Z"
     },
     {
       "group_id": "warlock",
@@ -8728,7 +8775,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:30:03Z"
+      "profile_checked_at": "2026-12-11T18:51:43Z"
     },
     {
       "group_id": "werewolves",
@@ -8751,7 +8798,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:30:05Z"
+      "profile_checked_at": "2026-12-11T18:51:43Z"
     },
     {
       "group_id": "weyhro",
@@ -8770,7 +8817,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:30:06Z"
+      "profile_checked_at": "2026-12-11T18:51:45Z"
     },
     {
       "group_id": "whispergate",
@@ -8784,7 +8831,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:30:08Z"
+      "profile_checked_at": "2026-12-11T18:51:47Z"
     },
     {
       "group_id": "white-lock",
@@ -8798,7 +8845,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:30:09Z"
+      "profile_checked_at": "2026-12-11T18:51:48Z"
     },
     {
       "group_id": "whitearmor",
@@ -8817,7 +8864,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:30:10Z"
+      "profile_checked_at": "2026-12-11T18:51:48Z"
     },
     {
       "group_id": "wikileaksv2",
@@ -8836,7 +8883,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:30:11Z"
+      "profile_checked_at": "2026-12-11T18:51:49Z"
     },
     {
       "group_id": "world-leaks",
@@ -8859,7 +8906,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:30:12Z"
+      "profile_checked_at": "2026-12-11T18:51:50Z"
     },
     {
       "group_id": "x3",
@@ -8878,7 +8925,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:30:13Z"
+      "profile_checked_at": "2026-12-11T18:51:51Z"
     },
     {
       "group_id": "xp95",
@@ -8897,7 +8944,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:30:14Z"
+      "profile_checked_at": "2026-12-11T18:51:52Z"
     },
     {
       "group_id": "xpl0itrs",
@@ -8916,7 +8963,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:30:15Z"
+      "profile_checked_at": "2026-12-11T18:51:53Z"
     },
     {
       "group_id": "xransom",
@@ -8930,7 +8977,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:30:16Z"
+      "profile_checked_at": "2026-12-11T18:51:54Z"
     },
     {
       "group_id": "yanluowang",
@@ -8944,7 +8991,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:30:18Z"
+      "profile_checked_at": "2026-12-11T18:51:55Z"
     },
     {
       "group_id": "yashma",
@@ -8958,7 +9005,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:30:18Z"
+      "profile_checked_at": "2026-12-11T18:51:57Z"
     },
     {
       "group_id": "yurei",
@@ -8977,7 +9024,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:30:20Z"
+      "profile_checked_at": "2026-12-11T18:51:58Z"
     },
     {
       "group_id": "zawoo",
@@ -8996,7 +9043,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:30:21Z"
+      "profile_checked_at": "2026-12-11T18:51:59Z"
     },
     {
       "group_id": "zeoticus",
@@ -9010,7 +9057,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:30:22Z"
+      "profile_checked_at": "2026-12-11T18:52:00Z"
     },
     {
       "group_id": "zeoticus-20",
@@ -9024,7 +9071,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "extortion_section_missing",
-      "profile_checked_at": "2026-12-10T17:30:23Z"
+      "profile_checked_at": "2026-12-11T18:52:02Z"
     },
     {
       "group_id": "zero-tolerance",
@@ -9043,7 +9090,7 @@
       "profile_status": "ok",
       "leak_sites_scope": "extortion_links",
       "leak_sites_status": "ok",
-      "profile_checked_at": "2026-12-10T17:30:24Z"
+      "profile_checked_at": "2026-12-11T18:52:03Z"
     }
   ]
 }
