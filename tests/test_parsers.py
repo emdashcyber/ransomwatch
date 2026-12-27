@@ -49,6 +49,22 @@ def fixture(name: str) -> str:
 
 
 class WatchGuardParserTests(unittest.TestCase):
+    def test_tracker_move_preserves_group_ids_and_pagination(self) -> None:
+        for path in ("/wgrd-red-cell/ransomware-tracker", "/wgrd-security-hub/ransomware-tracker"):
+            with self.subTest(path=path):
+                index = f"https://www.watchguard.com{path}"
+                markup = f"""
+                    <a href="{path}/endzone">Endzone</a>
+                    <a href="{path}/endzone/details">Details</a>
+                    <a href="https://example.invalid{path}/other">Other</a>
+                    <a href="?page=1" rel="next">Next</a>
+                    <a href="/unrelated?page=2">Unrelated</a>
+                """
+                groups, pages = refresh_groups.parse_tracker_page(markup, index)
+                self.assertEqual([g["group_id"] for g in groups], ["endzone"])
+                self.assertEqual(groups[0]["profile_url"], f"{index}/endzone")
+                self.assertEqual(pages, [f"{index}?page=1"])
+
     def test_tracker_page_extracts_group_metadata_and_pagination(self) -> None:
         groups, pages = refresh_groups.parse_tracker_page(
             fixture("watchguard-tracker-page-0.html"),

@@ -18,7 +18,9 @@ from json_io import read_json, utc_now, write_json_atomic
 
 
 ROOT = Path(__file__).resolve().parents[1]
-TRACKER_URL = "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker"
+TRACKER_PATH = "/wgrd-red-cell/ransomware-tracker"
+TRACKER_URL = f"https://www.watchguard.com{TRACKER_PATH}"
+TRACKER_PATHS = {TRACKER_PATH, "/wgrd-security-hub/ransomware-tracker"}
 OUTPUT_PATH = ROOT / "site" / "data" / "groups.json"
 MAX_TRACKER_PAGES = 100
 PROFILE_DELAY_SECONDS = 0.4
@@ -52,12 +54,8 @@ def _profile_group_id(url: str) -> str | None:
     parsed = urlparse(url)
     if not _is_watchguard(parsed.hostname):
         return None
-    prefix = "/wgrd-security-hub/ransomware-tracker/"
-    path = unquote(parsed.path)
-    if not path.startswith(prefix):
-        return None
-    slug = path[len(prefix):].strip("/")
-    if not slug or "/" in slug:
+    parent, _, slug = unquote(parsed.path).rstrip("/").rpartition("/")
+    if parent not in TRACKER_PATHS or not slug:
         return None
     return slugify(slug)
 
@@ -66,7 +64,7 @@ def _same_tracker_index(url: str) -> bool:
     parsed = urlparse(url)
     return (
         _is_watchguard(parsed.hostname)
-        and parsed.path.rstrip("/") == "/wgrd-security-hub/ransomware-tracker"
+        and parsed.path.rstrip("/") in TRACKER_PATHS
     )
 
 
